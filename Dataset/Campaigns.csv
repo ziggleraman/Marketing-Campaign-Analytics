@@ -1,0 +1,21 @@
+campaign_id,campaign_name,channel,objective,start_date,end_date,budget
+CMP001,New Year Offers,Email,Conversion,2025-01-06,2025-01-09,16799
+CMP002,Winter Clearance,SMS,Engagement,2025-01-24,2025-01-31,14043
+CMP003,Valentine Specials,SMS,Awareness,2025-02-11,2025-02-18,8182
+CMP004,Spring Launch,Email,Retention,2025-03-01,2025-03-06,17496
+CMP005,Member Rewards,Email,Retention,2025-03-19,2025-03-22,8868
+CMP006,Summer Essentials,Email,Conversion,2025-04-06,2025-04-14,7550
+CMP007,Mid-Year Sale,Email,Engagement,2025-04-24,2025-04-29,16535
+CMP008,Travel Collection,SMS,Retention,2025-05-12,2025-05-20,8242
+CMP009,Monsoon Deals,Email,Conversion,2025-05-30,2025-06-06,3683
+CMP010,Back to School,Email,Engagement,2025-06-17,2025-06-24,9778
+CMP011,Festive Preview,Email,Engagement,2025-07-05,2025-07-12,14833
+CMP012,Diwali Celebration,Email,Awareness,2025-07-23,2025-07-27,5436
+CMP013,Year-End Rewards,SMS,Awareness,2025-08-10,2025-08-15,9675
+CMP014,Product Spotlight,SMS,Conversion,2025-08-28,2025-09-02,4513
+CMP015,Welcome Series,SMS,Retention,2025-09-15,2025-09-20,13140
+CMP016,Loyalty Boost,SMS,Awareness,2025-10-03,2025-10-06,9873
+CMP017,Weekend Flash Sale,Email,Retention,2025-10-21,2025-10-27,7618
+CMP018,Customer Appreciation,Email,Retention,2025-11-08,2025-11-11,6017
+CMP019,Holiday Gift Guide,Email,Engagement,2025-11-26,2025-12-03,11249
+CMP020,Final Sale,Email,Conversion,2025-12-14,2025-12-21,12882
